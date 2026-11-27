@@ -1,0 +1,4 @@
+{
+  "platforms": ["android"],
+  "android": { "modules": ["expo.modules.h3agentnotifications.H3AgentNotificationsModule"] }
+}

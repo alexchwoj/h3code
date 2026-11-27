@@ -1,0 +1,17 @@
+{
+  "name": "@h3tools/mobile-terminal-native",
+  "version": "0.0.0",
+  "private": true,
+  "expo-module": {
+    "ios": {
+      "modules": [
+        "H3TerminalModule"
+      ]
+    },
+    "android": {
+      "modules": [
+        "expo.modules.h3terminal.H3TerminalModule"
+      ]
+    }
+  }
+}

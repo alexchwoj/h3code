@@ -1,0 +1,10 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["H3VoiceTranscriptionModule"],
+    "podspecPath": "ios/H3VoiceTranscription.podspec"
+  },
+  "android": {
+    "modules": ["expo.modules.h3voicetranscription.H3VoiceTranscriptionModule"]
+  }
+}

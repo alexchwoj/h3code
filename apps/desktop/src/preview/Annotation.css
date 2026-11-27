@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--h3-font-sans);
+  --font-mono: var(--h3-font-mono);
+  --color-background: var(--h3-background);
+  --color-foreground: var(--h3-foreground);
+  --color-popover: var(--h3-popover);
+  --color-popover-foreground: var(--h3-popover-foreground);
+  --color-primary: var(--h3-primary);
+  --color-primary-foreground: var(--h3-primary-foreground);
+  --color-muted: var(--h3-muted);
+  --color-muted-foreground: var(--h3-muted-foreground);
+  --color-accent: var(--h3-accent);
+  --color-accent-foreground: var(--h3-accent-foreground);
+  --color-border: var(--h3-border);
+  --color-input: var(--h3-input);
+  --color-ring: var(--h3-ring);
+  --radius-sm: calc(var(--h3-radius) - 4px);
+  --radius-md: calc(var(--h3-radius) - 2px);
+  --radius-lg: var(--h3-radius);
+  --radius-xl: calc(var(--h3-radius) + 4px);
+  --radius-2xl: calc(var(--h3-radius) + 8px);
+}
+
+:host {
+  --h3-font-sans:
+    "DM Sans Variable", "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
+    sans-serif;
+  --h3-font-mono:
+    "SF Mono", "SFMono-Regular", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, monospace;
+  --h3-radius: 0.625rem;
+  --h3-background: white;
+  --h3-foreground: oklch(0.269 0 0);
+  --h3-popover: white;
+  --h3-popover-foreground: oklch(0.269 0 0);
+  --h3-primary: oklch(0.488 0.217 264);
+  --h3-primary-foreground: white;
+  --h3-destructive: oklch(0.577 0.245 27.325);
+  --h3-muted: rgb(0 0 0 / 4%);
+  --h3-muted-foreground: oklch(0.556 0 0);
+  --h3-accent: rgb(0 0 0 / 4%);
+  --h3-accent-foreground: oklch(0.269 0 0);
+  --h3-border: rgb(0 0 0 / 8%);
+  --h3-input: rgb(0 0 0 / 10%);
+  --h3-ring: oklch(0.488 0.217 264);
+  color: var(--h3-foreground);
+  font-family: var(--h3-font-sans);
+}
+
+* {
+  box-sizing: border-box;
+  border-color: var(--h3-border);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--h3-ring) 72%, transparent);
+  outline-offset: -2px;
+}
+
+/* Utility display classes must not override the native hidden state. */
+[hidden] {
+  display: none !important;
+}

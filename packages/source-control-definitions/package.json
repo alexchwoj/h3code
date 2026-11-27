@@ -1,0 +1,25 @@
+{
+  "name": "@h3tools/source-control-definitions",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./registry": {
+      "types": "./src/registry.ts",
+      "import": "./src/registry.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "effect-tsgo tsrs --noEmit"
+  },
+  "dependencies": {
+    "@h3tools/source-control-azure-devops": "workspace:*",
+    "@h3tools/source-control-bitbucket": "workspace:*",
+    "@h3tools/source-control-core": "workspace:*",
+    "@h3tools/source-control-cursor-origin": "workspace:*",
+    "@h3tools/source-control-forgejo": "workspace:*",
+    "@h3tools/source-control-gitcafe": "workspace:*",
+    "@h3tools/source-control-github": "workspace:*",
+    "@h3tools/source-control-gitlab": "workspace:*",
+    "@h3tools/source-control-tanstack-source": "workspace:*"
+  }
+}

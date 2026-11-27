@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="864" viewBox="0 0 640 432">
+  <defs>
+    <linearGradient id="veil" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#B7B7B7" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#A5A5A5" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#D1D1D1" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#C8C8C8"/>
+      <stop offset=".5" stop-color="#DBDBDB"/>
+      <stop offset="1" stop-color="#B5B5B5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="432" fill="#E9E9EB"/>
+  <path d="M-60 293C95 220 214 304 362 256S559 191 707 257" stroke="url(#veil)" stroke-width="146" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-60 306C113 252 223 298 367 272S553 242 707 280" stroke="url(#silk)" stroke-width="86" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-60 266C113 212 223 258 367 232S553 202 707 240" stroke="#F5F5F5" stroke-width="0.8" fill="none" opacity="0.42" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Official mark from apps/web/src/components/H3Wordmark.tsx. -->
+  <svg x="32" y="23" width="30" height="20" viewBox="0 0 1074 714" fill="#303034">
+    <path d="M126 700L0 700L0 0L126 0L126 265L144 265Q152 249 169 233Q186 217 214.5 206.5Q243 196 287 196L287 196Q345 196 388.5 222.5Q432 249 456 295.5Q480 342 480 404L480 404L480 700L354 700L354 414Q354 358 326.5 330Q299 302 248 302L248 302Q190 302 158 340.5Q126 379 126 448L126 448L126 700ZM810 714L810 714Q731 714 670 686Q609 658 574.5 605.5Q540 553 540 481L540 481L540 463L668 463L668 477Q668 533 707 566.5Q746 600 810 600L810 600Q875 600 910.5 569Q946 538 946 491L946 491L946 481Q946 449 930 429Q914 409 887 399.5Q860 390 826 390L826 390L686 390L686 250L912 130L912 114L558 114L558 0L1054 0L1054 170L843 282L843 298L880 298Q927 298 971.5 317Q1016 336 1045 375.5Q1074 415 1074 478L1074 478L1074 490Q1074 558 1041 608.5Q1008 659 948.5 686.5Q889 714 810 714Z"/>
+  </svg>
+  <text x="320" y="104" fill="#303034" font-family="Helvetica" font-size="23" font-weight="700" text-anchor="middle">Drag H3 Code into Applications.</text>
+  <path d="M270 204Q320 179 370 204M358 190L370 204L351 209" stroke="#505057" stroke-width="2.2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="367" fill="#626269" font-family="Helvetica" font-size="12" font-weight="400" text-anchor="middle">Once copied, open it from Applications.</text>
+</svg>

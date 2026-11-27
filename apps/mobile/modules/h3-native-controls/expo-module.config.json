@@ -1,0 +1,20 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["H3NativeControlsModule", "H3KeyboardCommandsModule"],
+    "appDelegateSubscribers": [
+      "H3WorkspaceOrientationSubscriber",
+      "H3MenuDismissTouchGateSubscriber",
+      "H3BackgroundGraceSubscriber"
+    ]
+  },
+  "android": {
+    "modules": [
+      "expo.modules.h3nativecontrols.H3NativeControlsModule",
+      "expo.modules.h3nativecontrols.H3WorkspaceNavigationModule",
+      "expo.modules.h3nativecontrols.H3KeyboardCommandsModule",
+      "expo.modules.h3nativecontrols.H3FoldPostureModule",
+      "expo.modules.h3nativecontrols.H3SecretInputModule"
+    ]
+  }
+}

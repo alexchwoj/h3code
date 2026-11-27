@@ -1,0 +1,10 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["H3TerminalModule"],
+    "podspecPath": "H3TerminalNative.podspec"
+  },
+  "android": {
+    "modules": ["expo.modules.h3terminal.H3TerminalModule"]
+  }
+}

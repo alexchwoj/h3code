@@ -1,0 +1,17 @@
+{
+  "name": "@h3tools/mobile-review-diff-native",
+  "version": "0.0.0",
+  "private": true,
+  "expo-module": {
+    "ios": {
+      "modules": [
+        "H3ReviewDiffModule"
+      ]
+    },
+    "android": {
+      "modules": [
+        "expo.modules.h3reviewdiff.H3ReviewDiffModule"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "H3 App Testing"
+  short_description: "Test web and desktop in H3's Browser panel"
+  default_prompt: "Use $test-h3-app to verify the affected web or desktop flow through H3's Browser panel."

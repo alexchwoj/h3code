@@ -1,0 +1,9 @@
+src/
+pkg/
+*.AppImage
+*.pkg.tar.zst
+.SRCINFO
+h3code-bin-*.png
+h3code-bin-*-LICENSE
+h3code-nightly-bin-*.png
+h3code-nightly-bin-*-LICENSE
